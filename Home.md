@@ -2,3 +2,5 @@
 ## Overview
 ![](https://github.com/stevenfoong/Elektro/raw/master/overview.png)
 ### Architect Design
+![](https://github.com/stevenfoong/Elektro/raw/master/Architect-Design-01.png)
+![](https://github.com/stevenfoong/Elektro/raw/master/Architect-Design-02.png)
