@@ -5,4 +5,5 @@
 ![](https://github.com/stevenfoong/Elektro/raw/master/Architect-Design-01.png)
 ![](https://github.com/stevenfoong/Elektro/raw/master/Architect-Design-02.png)
 <p>To be continue ...</p>
+
 ## Features
