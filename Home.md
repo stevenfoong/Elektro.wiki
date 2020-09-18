@@ -10,3 +10,4 @@
 * Support multiple incoming IM channel
 * Support multiple incoming chat bot
 * Support multiple outing communication channel
+* Need to provide 6 pin code when perform edit action
