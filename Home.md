@@ -7,3 +7,6 @@
 <p>To be continue ...</p>
 
 ## Features
+* Support multiple incoming IM channel
+* Support multiple incoming chat bot
+* Support multiple outing communication channel
